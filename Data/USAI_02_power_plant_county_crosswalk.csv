@@ -1,0 +1,602 @@
+State,County,FIPS,alloc_weight
+Alabama,autauga,01001,1.0
+Alabama,covington,01039,1.0
+Alabama,etowah,01055,1.0
+Alabama,greene,01063,1.0
+Alabama,houston,01069,1.0
+Alabama,jefferson,01073,1.0
+Alabama,lee,01081,1.0
+Alabama,limestone,01083,1.0
+Alabama,mobile,01097,1.0
+Alabama,morgan,01103,1.0
+Alabama,shelby,01117,1.0
+Alabama,tallapoosa,01123,1.0
+Alabama,washington,01129,1.0
+Arizona,apache,04001,1.0
+Arizona,cochise,04003,1.0
+Arizona,maricopa,04013,1.0
+Arizona,mohave,04015,1.0
+Arizona,navajo,04017,1.0
+Arizona,pima,04019,1.0
+Arizona,pinal,04021,1.0
+Arizona,yuma,04027,1.0
+Arkansas,benton,05007,1.0
+Arkansas,franklin,05047,1.0
+Arkansas,hempstead,05057,1.0
+Arkansas,hot spring,05059,1.0
+Arkansas,independence,05063,1.0
+Arkansas,jefferson,05069,1.0
+Arkansas,mississippi,05093,1.0
+Arkansas,ouachita,05103,1.0
+Arkansas,pope,05115,1.0
+Arkansas,pulaski,05119,1.0
+Arkansas,union,05139,1.0
+Arkansas,woodruff,05147,1.0
+California,alameda,06001,1.0
+California,colusa,06011,1.0
+California,contra costa,06013,1.0
+California,fresno,06019,1.0
+California,humboldt,06023,1.0
+California,imperial,06025,1.0
+California,kern,06029,1.0
+California,lassen,06035,1.0
+California,los angeles,06037,1.0
+California,madera,06039,1.0
+California,merced,06047,1.0
+California,monterey,06053,1.0
+California,orange,06059,1.0
+California,placer,06061,1.0
+California,riverside,06065,1.0
+California,sacramento,06067,1.0
+California,san bernardino,06071,1.0
+California,san diego,06073,1.0
+California,san joaquin,06077,1.0
+California,santa clara,06085,1.0
+California,shasta,06089,1.0
+California,stanislaus,06099,1.0
+California,tuolumne,06109,1.0
+California,ventura,06111,1.0
+California,yolo,06113,1.0
+Colorado,adams,08001,1.0
+Colorado,denver,08031,1.0
+Colorado,eagle,08037,1.0
+Colorado,el paso,08041,1.0
+Colorado,garfield,08045,1.0
+Colorado,larimer,08069,1.0
+Colorado,moffat,08081,1.0
+Colorado,morgan,08087,1.0
+Colorado,pueblo,08101,1.0
+Colorado,routt,08107,1.0
+Colorado,weld,08123,1.0
+Connecticut,capitol,09110,1.0
+Connecticut,greater bridgeport,09120,1.0
+Connecticut,lower connecticut river valley,09130,1.0
+Connecticut,naugatuck valley,09140,1.0
+Connecticut,south central connecticut,09170,1.0
+Connecticut,southeastern connecticut,09180,1.0
+Delaware,kent,10001,1.0
+Delaware,new castle,10003,1.0
+Delaware,sussex,10005,1.0
+Florida,alachua,12001,1.0
+Florida,bay,12005,1.0
+Florida,broward,12011,1.0
+Florida,citrus,12017,1.0
+Florida,duval,12031,1.0
+Florida,escambia,12033,1.0
+Florida,hardee,12049,1.0
+Florida,hillsborough,12057,1.0
+Florida,lake,12069,1.0
+Florida,lee,12071,1.0
+Florida,leon,12073,1.0
+Florida,liberty,12077,1.0
+Florida,manatee,12081,1.0
+Florida,martin,12085,1.0
+Florida,miami-dade,12086,1.0
+Florida,okeechobee,12093,1.0
+Florida,orange,12095,1.0
+Florida,osceola,12097,1.0
+Florida,palm beach,12099,1.0
+Florida,pasco,12101,1.0
+Florida,pinellas,12103,1.0
+Florida,polk,12105,1.0
+Florida,putnam,12107,1.0
+Florida,santa rosa,12113,1.0
+Florida,st. lucie,12111,1.0
+Florida,volusia,12127,1.0
+Florida,wakulla,12129,1.0
+Georgia,appling,13001,1.0
+Georgia,bartow,13015,1.0
+Georgia,burke,13033,1.0
+Georgia,cobb,13067,1.0
+Georgia,coweta,13077,1.0
+Georgia,dougherty,13095,1.0
+Georgia,effingham,13103,1.0
+Georgia,franklin,13119,1.0
+Georgia,heard,13149,1.0
+Georgia,houston,13153,1.0
+Georgia,madison,13195,1.0
+Georgia,monroe,13207,1.0
+Georgia,murray,13213,1.0
+Georgia,rabun,13241,1.0
+Idaho,kootenai,16055,1.0
+Idaho,payette,16075,1.0
+Illinois,christian,17021,1.0
+Illinois,cook,17031,1.0
+Illinois,de witt,17039,1.0
+Illinois,grundy,17063,1.0
+Illinois,jackson,17077,1.0
+Illinois,jasper,17079,1.0
+Illinois,kendall,17093,1.0
+Illinois,la salle,17099,1.0
+Illinois,lake,17097,1.0
+Illinois,lee,17103,1.0
+Illinois,massac,17127,1.0
+Illinois,ogle,17141,1.0
+Illinois,peoria,17143,1.0
+Illinois,randolph,17157,1.0
+Illinois,rock island,17161,1.0
+Illinois,sangamon,17167,1.0
+Illinois,shelby,17173,1.0
+Illinois,st. clair,17163,1.0
+Illinois,tazewell,17179,1.0
+Illinois,will,17197,1.0
+Illinois,williamson,17199,1.0
+Indiana,dearborn,18029,1.0
+Indiana,floyd,18043,1.0
+Indiana,gibson,18051,1.0
+Indiana,hamilton,18057,1.0
+Indiana,jasper,18073,1.0
+Indiana,jefferson,18077,1.0
+Indiana,lake,18089,1.0
+Indiana,laporte,18091,1.0
+Indiana,marion,18097,1.0
+Indiana,morgan,18109,1.0
+Indiana,pike,18125,1.0
+Indiana,posey,18129,1.0
+Indiana,spencer,18147,1.0
+Indiana,st. joseph,18141,1.0
+Indiana,sullivan,18153,1.0
+Indiana,vermillion,18165,1.0
+Indiana,vigo,18167,1.0
+Indiana,warrick,18173,1.0
+Indiana,wayne,18177,1.0
+Iowa,allamakee,19005,1.0
+Iowa,black hawk,19013,1.0
+Iowa,cerro gordo,19033,1.0
+Iowa,clay,19041,1.0
+Iowa,des moines,19057,1.0
+Iowa,linn,19113,1.0
+Iowa,louisa,19115,1.0
+Iowa,marshall,19127,1.0
+Iowa,muscatine,19139,1.0
+Iowa,polk,19153,1.0
+Iowa,story,19169,1.0
+Iowa,union,19175,1.0
+Iowa,wapello,19179,1.0
+Iowa,woodbury,19193,1.0
+Kansas,barton,20009,1.0
+Kansas,cherokee,20021,1.0
+Kansas,coffey,20031,1.0
+Kansas,cowley,20035,1.0
+Kansas,douglas,20045,1.0
+Kansas,finney,20055,1.0
+Kansas,ford,20057,1.0
+Kansas,linn,20107,1.0
+Kansas,montgomery,20125,1.0
+Kansas,pottawatomie,20149,1.0
+Kansas,pratt,20151,1.0
+Kansas,seward,20175,1.0
+Kansas,sumner,20191,1.0
+Kansas,wyandotte,20209,1.0
+Kentucky,boone,21015,1.0
+Kentucky,carroll,21041,1.0
+Kentucky,daviess,21059,1.0
+Kentucky,jefferson,21111,1.0
+Kentucky,lawrence,21127,1.0
+Kentucky,mason,21161,1.0
+Kentucky,mccracken,21145,1.0
+Kentucky,mercer,21167,1.0
+Kentucky,muhlenberg,21177,1.0
+Kentucky,ohio,21183,1.0
+Kentucky,pulaski,21199,1.0
+Kentucky,trimble,21223,1.0
+Kentucky,webster,21233,1.0
+Louisiana,acadia,22001,1.0
+Louisiana,caddo,22017,1.0
+Louisiana,calcasieu,22019,1.0
+Louisiana,de soto,22031,1.0
+Louisiana,evangeline,22039,1.0
+Louisiana,iberville,22047,1.0
+Louisiana,jefferson,22051,1.0
+Louisiana,ouachita,22073,1.0
+Louisiana,pointe coupee,22077,1.0
+Louisiana,rapides,22079,1.0
+Louisiana,st. charles,22089,1.0
+Louisiana,st. mary,22101,1.0
+Louisiana,terrebonne,22109,1.0
+Louisiana,west feliciana,22125,1.0
+Maine,androscoggin,23001,1.0
+Maine,cumberland,23005,1.0
+Maine,franklin,23007,1.0
+Maine,oxford,23017,1.0
+Maine,penobscot,23019,1.0
+Maine,waldo,23027,1.0
+Maine,washington,23029,1.0
+Maryland,allegany,24001,1.0
+Maryland,anne arundel,24003,1.0
+Maryland,baltimore city,24510,1.0
+Maryland,cecil,24015,1.0
+Maryland,charles,24017,1.0
+Maryland,dorchester,24019,1.0
+Maryland,montgomery,24031,1.0
+Maryland,prince george's,24033,1.0
+Massachusetts,berkshire,25003,1.0
+Massachusetts,bristol,25005,1.0
+Massachusetts,essex,25009,1.0
+Massachusetts,hampden,25013,1.0
+Massachusetts,middlesex,25017,1.0
+Massachusetts,plymouth,25023,1.0
+Massachusetts,worcester,25027,1.0
+Michigan,alcona,26001,1.0
+Michigan,baraga,26013,1.0
+Michigan,bay,26017,1.0
+Michigan,berrien,26021,1.0
+Michigan,crawford,26039,1.0
+Michigan,eaton,26045,1.0
+Michigan,genesee,26049,1.0
+Michigan,ingham,26065,1.0
+Michigan,jackson,26075,1.0
+Michigan,kent,26081,1.0
+Michigan,manistee,26101,1.0
+Michigan,mason,26105,1.0
+Michigan,midland,26111,1.0
+Michigan,missaukee,26113,1.0
+Michigan,monroe,26115,1.0
+Michigan,montmorency,26119,1.0
+Michigan,ottawa,26139,1.0
+Michigan,st. clair,26147,1.0
+Michigan,van buren,26159,1.0
+Michigan,wayne,26163,1.0
+Michigan,wexford,26165,1.0
+Minnesota,blue earth,27013,1.0
+Minnesota,dakota,27037,1.0
+Minnesota,goodhue,27049,1.0
+Minnesota,hennepin,27053,1.0
+Minnesota,itasca,27061,1.0
+Minnesota,mcleod,27085,1.0
+Minnesota,otter tail,27111,1.0
+Minnesota,ramsey,27123,1.0
+Minnesota,rice,27131,1.0
+Minnesota,sherburne,27141,1.0
+Minnesota,st. louis,27137,1.0
+Minnesota,washington,27163,1.0
+Minnesota,wright,27171,1.0
+Mississippi,attala,28007,1.0
+Mississippi,benton,28009,1.0
+Mississippi,choctaw,28019,1.0
+Mississippi,claiborne,28021,1.0
+Mississippi,desoto,28033,1.0
+Mississippi,harrison,28047,1.0
+Mississippi,hinds,28049,1.0
+Mississippi,jackson,28059,1.0
+Mississippi,jones,28067,1.0
+Mississippi,kemper,28069,1.0
+Mississippi,lowndes,28087,1.0
+Mississippi,panola,28107,1.0
+Mississippi,warren,28149,1.0
+Mississippi,washington,28151,1.0
+Missouri,boone,29019,1.0
+Missouri,callaway,29027,1.0
+Missouri,cass,29037,1.0
+Missouri,dunklin,29069,1.0
+Missouri,franklin,29071,1.0
+Missouri,greene,29077,1.0
+Missouri,jackson,29095,1.0
+Missouri,jasper,29097,1.0
+Missouri,jefferson,29099,1.0
+Missouri,new madrid,29143,1.0
+Missouri,platte,29165,1.0
+Missouri,randolph,29175,1.0
+Missouri,scott,29201,1.0
+Missouri,st. charles,29183,1.0
+Missouri,st. louis,29510,1.0
+Montana,big horn,30003,1.0
+Montana,richland,30083,1.0
+Montana,rosebud,30087,1.0
+Nebraska,adams,31001,1.0
+Nebraska,dodge,31053,1.0
+Nebraska,douglas,31055,1.0
+Nebraska,gage,31067,1.0
+Nebraska,gosper,31073,1.0
+Nebraska,hall,31079,1.0
+Nebraska,lancaster,31109,1.0
+Nebraska,lincoln,31111,1.0
+Nebraska,nemaha,31127,1.0
+Nebraska,otoe,31131,1.0
+Nevada,clark,32003,1.0
+Nevada,eureka,32011,1.0
+Nevada,humboldt,32013,1.0
+Nevada,lyon,32019,1.0
+Nevada,storey,32029,1.0
+New Hampshire,carroll,33003,1.0
+New Hampshire,coos,33007,1.0
+New Hampshire,grafton,33009,1.0
+New Hampshire,merrimack,33013,1.0
+New Hampshire,rockingham,33015,1.0
+New Hampshire,sullivan,33019,1.0
+New Jersey,bergen,34003,1.0
+New Jersey,camden,34007,1.0
+New Jersey,essex,34013,1.0
+New Jersey,gloucester,34015,1.0
+New Jersey,hunterdon,34019,1.0
+New Jersey,middlesex,34023,1.0
+New Jersey,ocean,34029,1.0
+New Jersey,salem,34033,1.0
+New Jersey,union,34039,1.0
+New Mexico,bernalillo,35001,1.0
+New Mexico,dona ana,35013,1.0
+New Mexico,lea,35025,1.0
+New Mexico,luna,35029,1.0
+New Mexico,mckinley,35031,1.0
+New Mexico,san juan,35045,1.0
+New York,albany,36001,1.0
+New York,allegany,36003,1.0
+New York,cattaraugus,36009,1.0
+New York,chautauqua,36013,1.0
+New York,erie,36029,1.0
+New York,genesee,36037,1.0
+New York,jefferson,36045,1.0
+New York,lewis,36049,1.0
+New York,nassau,36059,1.0
+New York,niagara,36063,1.0
+New York,oneida,36065,1.0
+New York,onondaga,36067,1.0
+New York,orange,36071,1.0
+New York,oswego,36075,1.0
+New York,queens,36081,1.0
+New York,rensselaer,36083,1.0
+New York,saratoga,36091,1.0
+New York,st. lawrence,36089,1.0
+New York,suffolk,36103,1.0
+New York,washington,36115,1.0
+New York,wayne,36117,1.0
+New York,westchester,36119,1.0
+New York,wyoming,36121,1.0
+New York,yates,36123,1.0
+North Carolina,buncombe,37021,1.0
+North Carolina,catawba,37035,1.0
+North Carolina,cleveland,37045,1.0
+North Carolina,craven,37049,1.0
+North Carolina,cumberland,37051,1.0
+North Carolina,gaston,37071,1.0
+North Carolina,halifax,37083,1.0
+North Carolina,mecklenburg,37119,1.0
+North Carolina,new hanover,37129,1.0
+North Carolina,person,37145,1.0
+North Carolina,richmond,37153,1.0
+North Carolina,robeson,37155,1.0
+North Carolina,rockingham,37157,1.0
+North Carolina,rowan,37159,1.0
+North Carolina,stokes,37169,1.0
+North Carolina,wake,37183,1.0
+North Carolina,wayne,37191,1.0
+North Dakota,mclean,38055,1.0
+North Dakota,mercer,38057,1.0
+North Dakota,oliver,38065,1.0
+North Dakota,stutsman,38093,1.0
+Ohio,butler,39017,1.0
+Ohio,clermont,39025,1.0
+Ohio,coshocton,39031,1.0
+Ohio,gallia,39053,1.0
+Ohio,hamilton,39061,1.0
+Ohio,jefferson,39081,1.0
+Ohio,lake,39085,1.0
+Ohio,lawrence,39087,1.0
+Ohio,lorain,39093,1.0
+Ohio,lucas,39095,1.0
+Ohio,muskingum,39119,1.0
+Ohio,ottawa,39123,1.0
+Ohio,sandusky,39143,1.0
+Ohio,trumbull,39155,1.0
+Ohio,tuscarawas,39157,1.0
+Ohio,washington,39167,1.0
+Ohio,wayne,39169,1.0
+Oklahoma,caddo,40015,1.0
+Oklahoma,choctaw,40023,1.0
+Oklahoma,comanche,40031,1.0
+Oklahoma,kay,40071,1.0
+Oklahoma,le flore,40079,1.0
+Oklahoma,mayes,40097,1.0
+Oklahoma,mcclain,40087,1.0
+Oklahoma,muskogee,40101,1.0
+Oklahoma,noble,40103,1.0
+Oklahoma,oklahoma,40109,1.0
+Oklahoma,pittsburg,40121,1.0
+Oklahoma,rogers,40131,1.0
+Oklahoma,seminole,40133,1.0
+Oklahoma,tulsa,40143,1.0
+Oklahoma,wagoner,40145,1.0
+Oklahoma,woodward,40153,1.0
+Oregon,columbia,41009,1.0
+Oregon,jackson,41029,1.0
+Oregon,klamath,41035,1.0
+Oregon,marion,41047,1.0
+Oregon,morrow,41049,1.0
+Oregon,umatilla,41059,1.0
+Pennsylvania,allegheny,42003,1.0
+Pennsylvania,armstrong,42005,1.0
+Pennsylvania,beaver,42007,1.0
+Pennsylvania,berks,42011,1.0
+Pennsylvania,bucks,42017,1.0
+Pennsylvania,cambria,42021,1.0
+Pennsylvania,carbon,42025,1.0
+Pennsylvania,clearfield,42033,1.0
+Pennsylvania,delaware,42045,1.0
+Pennsylvania,fayette,42051,1.0
+Pennsylvania,indiana,42063,1.0
+Pennsylvania,lackawanna,42069,1.0
+Pennsylvania,lancaster,42071,1.0
+Pennsylvania,lawrence,42073,1.0
+Pennsylvania,lebanon,42075,1.0
+Pennsylvania,luzerne,42079,1.0
+Pennsylvania,montgomery,42091,1.0
+Pennsylvania,montour,42093,1.0
+Pennsylvania,northampton,42095,1.0
+Pennsylvania,northumberland,42097,1.0
+Pennsylvania,schuylkill,42107,1.0
+Pennsylvania,snyder,42109,1.0
+Pennsylvania,venango,42121,1.0
+Pennsylvania,westmoreland,42129,1.0
+Pennsylvania,york,42133,1.0
+Rhode Island,newport,44005,1.0
+Rhode Island,providence,44007,1.0
+South Carolina,aiken,45003,1.0
+South Carolina,allendale,45005,1.0
+South Carolina,anderson,45007,1.0
+South Carolina,berkeley,45015,1.0
+South Carolina,calhoun,45017,1.0
+South Carolina,cherokee,45021,1.0
+South Carolina,darlington,45031,1.0
+South Carolina,dorchester,45035,1.0
+South Carolina,fairfield,45039,1.0
+South Carolina,georgetown,45043,1.0
+South Carolina,jasper,45053,1.0
+South Carolina,lexington,45063,1.0
+South Carolina,oconee,45073,1.0
+South Carolina,orangeburg,45075,1.0
+South Carolina,richland,45079,1.0
+South Carolina,york,45091,1.0
+South Dakota,grant,46051,1.0
+Tennessee,anderson,47001,1.0
+Tennessee,hamilton,47065,1.0
+Tennessee,hawkins,47073,1.0
+Tennessee,haywood,47075,1.0
+Tennessee,rhea,47143,1.0
+Tennessee,roane,47145,1.0
+Tennessee,shelby,47157,1.0
+Tennessee,stewart,47161,1.0
+Tennessee,sumner,47165,1.0
+Texas,atascosa,48013,1.0
+Texas,bastrop,48021,1.0
+Texas,bell,48027,1.0
+Texas,bexar,48029,1.0
+Texas,bosque,48035,1.0
+Texas,brazoria,48039,1.0
+Texas,brazos,48041,1.0
+Texas,cameron,48061,1.0
+Texas,chambers,48071,1.0
+Texas,cherokee,48073,1.0
+Texas,collin,48085,1.0
+Texas,dallas,48113,1.0
+Texas,denton,48121,1.0
+Texas,ector,48135,1.0
+Texas,el paso,48141,1.0
+Texas,ellis,48139,1.0
+Texas,fayette,48149,1.0
+Texas,fort bend,48157,1.0
+Texas,freestone,48161,1.0
+Texas,galveston,48167,1.0
+Texas,goliad,48175,1.0
+Texas,grayson,48181,1.0
+Texas,gregg,48183,1.0
+Texas,grimes,48185,1.0
+Texas,guadalupe,48187,1.0
+Texas,harris,48201,1.0
+Texas,harrison,48203,1.0
+Texas,hays,48209,1.0
+Texas,henderson,48213,1.0
+Texas,hidalgo,48215,1.0
+Texas,hood,48221,1.0
+Texas,howard,48227,1.0
+Texas,hunt,48231,1.0
+Texas,johnson,48251,1.0
+Texas,kaufman,48257,1.0
+Texas,lamar,48277,1.0
+Texas,lamb,48279,1.0
+Texas,limestone,48293,1.0
+Texas,llano,48299,1.0
+Texas,lubbock,48303,1.0
+Texas,marion,48315,1.0
+Texas,matagorda,48321,1.0
+Texas,mclennan,48309,1.0
+Texas,montgomery,48339,1.0
+Texas,nacogdoches,48347,1.0
+Texas,newton,48351,1.0
+Texas,nueces,48355,1.0
+Texas,orange,48361,1.0
+Texas,palo pinto,48363,1.0
+Texas,potter,48375,1.0
+Texas,robertson,48395,1.0
+Texas,rusk,48401,1.0
+Texas,san patricio,48409,1.0
+Texas,somervell,48425,1.0
+Texas,tarrant,48439,1.0
+Texas,titus,48449,1.0
+Texas,travis,48453,1.0
+Texas,victoria,48469,1.0
+Texas,wharton,48481,1.0
+Texas,wichita,48485,1.0
+Texas,wilbarger,48487,1.0
+Texas,wise,48497,1.0
+Texas,yoakum,48501,1.0
+Texas,young,48503,1.0
+Utah,carbon,49007,1.0
+Utah,emery,49015,1.0
+Utah,millard,49027,1.0
+Utah,salt lake,49035,1.0
+Utah,uintah,49047,1.0
+Utah,utah,49049,1.0
+Vermont,caledonia,50005,1.0
+Vermont,chittenden,50007,1.0
+Virginia,buckingham,51029,1.0
+Virginia,campbell,51031,1.0
+Virginia,chesterfield,51041,1.0
+Virginia,fairfax,51600,1.0
+Virginia,fluvanna,51065,1.0
+Virginia,halifax,51083,1.0
+Virginia,hopewell,51670,1.0
+Virginia,king george,51099,1.0
+Virginia,loudoun,51107,1.0
+Virginia,louisa,51109,1.0
+Virginia,prince george,51149,1.0
+Virginia,prince william,51153,1.0
+Virginia,russell,51167,1.0
+Virginia,southampton,51175,1.0
+Washington,benton,53005,1.0
+Washington,clark,53011,1.0
+Washington,cowlitz,53015,1.0
+Washington,grays harbor,53027,1.0
+Washington,klickitat,53039,1.0
+Washington,lewis,53041,1.0
+Washington,pierce,53053,1.0
+Washington,spokane,53063,1.0
+Washington,stevens,53065,1.0
+Washington,whatcom,53073,1.0
+West Virginia,grant,54023,1.0
+West Virginia,harrison,54033,1.0
+West Virginia,marion,54049,1.0
+West Virginia,marshall,54051,1.0
+West Virginia,mason,54053,1.0
+West Virginia,monongalia,54061,1.0
+West Virginia,pleasants,54073,1.0
+West Virginia,putnam,54079,1.0
+Wisconsin,ashland,55003,1.0
+Wisconsin,buffalo,55011,1.0
+Wisconsin,columbia,55021,1.0
+Wisconsin,dane,55025,1.0
+Wisconsin,jefferson,55055,1.0
+Wisconsin,la crosse,55063,1.0
+Wisconsin,manitowoc,55071,1.0
+Wisconsin,marathon,55073,1.0
+Wisconsin,milwaukee,55079,1.0
+Wisconsin,outagamie,55087,1.0
+Wisconsin,ozaukee,55089,1.0
+Wisconsin,rock,55105,1.0
+Wisconsin,sheboygan,55117,1.0
+Wisconsin,vernon,55123,1.0
+Wyoming,campbell,56005,1.0
+Wyoming,converse,56009,1.0
+Wyoming,laramie,56021,1.0
+Wyoming,lincoln,56023,1.0
+Wyoming,platte,56031,1.0
+Wyoming,sweetwater,56037,1.0
