@@ -86,4 +86,4 @@ In Figure 5, the share for a group of states equals its total divided by the cor
 
 Please use the following citation when using the data, methods or results of this work:
 
-Xiao, T., You, F., SRedistribution of Economic, Environmental and Public-Health Impacts under Power-System Adaptation to AI Data Center Growth. Submitted to Nature Sustainability.
+Xiao, T., You, F., Redistribution of Economic, Environmental and Public-Health Impacts under Power-System Adaptation to AI Data Center Growth. Submitted to Nature Sustainability.
